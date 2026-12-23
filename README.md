@@ -119,3 +119,7 @@ DB_PATH=./scratch.db WEBHOOK_SECRET=test OWNER_NAME=Alex venv/bin/python server.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Support
+
+If you like this, you can [buy me a coffee](https://buymeacoffee.com/ghostinthebus).
